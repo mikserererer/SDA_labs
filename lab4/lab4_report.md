@@ -148,3 +148,8 @@ int main(void) {
 ---
 
 ## 5. Скріншоти тестування програми
+![Тест 1 - значення X = 12.5](lab4_images/test1.png)
+![Тест 2 - значення X = 2.2](lab4_images/test2.png)
+![Тест 3 - значення X = 18.2](lab4_images/test3.png)
+![Тест 4 - значення X = 30.0](lab4_images/test4.png)
+![Тест 5 - значення X = 13.5](lab4_images/test5.png)
